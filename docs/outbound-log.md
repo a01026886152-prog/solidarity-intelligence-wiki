@@ -51,11 +51,24 @@ git diff --name-only origin/master origin/claude/modest-mayer-e1qpv4
 3. 이 브랜치를 master에 합치기 전에 1·2번을 정한다.
 4. 자료실 주소와 의회·위원회 이름을 동료용 설정 예시(`config.example.json`)에 남길지 정한다.
 
+## 2026-12-03 — 공개 저장소 정리와 올리지 않을 파일 규칙 (다른 세션 + 사용자 지정)
+
+- 다른 세션이 이 브랜치와 master의 기록을 새로 써서(커밋 번호가 모두 바뀜) 아래 3개 파일을 **모든 커밋 기록에서** 뺐다. 다른 세션이라고 본 근거: 커밋 `b3804ce`에 적힌 세션 주소가 이 세션과 다르고, 정리 전 커밋(`8bc6af2` 등)이 새 기록에 들어 있지 않다. 2026-12-03 이 세션에서 GitHub를 새로 받아 `git log -- <파일>`·`git ls-tree`로 확인했을 때, 정리된 브랜치(`b3804ce`)와 master(`fbea8ca`) 모두 현재 파일과 기록에 세 파일이 없다. [근거 2]
+  - `uijeong/outputs/speech/2026-10-21-youth-safe-housing.md` (5분 발언 원고)
+  - `wiki/field-notes/2026-seoul-housing-committee-audit/README.md`
+  - `wiki/field-notes/2026-seoul-housing-committee-audit/democratic-caucus-agenda.md`
+- 같은 세션이 `.gitignore`에 규칙을 더했다(커밋 `b3804ce`): `uijeong/outputs/**`(`.gitkeep`만 예외), `*.hwp`·`*.hwpx`·`*.docx`·`*.xlsx`·`*.pdf`(어디에 있든), `analysis/`. 사용자가 이 세션에 준 규칙과 같다. [근거 2]
+- 이 세션은 `CLAUDE.md` '저장'에 같은 규칙을 한 줄 더했다.
+- 남은 것: 정리 전 커밋 번호(예: `8bc6af2`~`34578e1`, 위 93개 기록의 커밋)는 GitHub 화면 목록에서는 사라지지만, 번호를 아는 사람은 한동안 열 수 있다(10-31 핸드오버 남은 작업 1과 같은 사정). 완전 삭제는 GitHub 지원팀에 요청해야 한다.
+- 규칙이 어긋난 곳: `.claude/agents/rangrang-byeol.md` 검토 순서 5번의 'GitHub에 올라가는 폴더(`uijeong/outputs/research/` 밖)'는 이제 `uijeong/outputs/` 전체가 올라가지 않으므로 '`uijeong/outputs/` 밖'이 맞다. 랑랑별 규칙을 고치면 시험 세트 재측정이 필요해 사용자가 정한다.
+- 링크가 끊긴 곳: 지운 위키 README를 가리키는 링크가 `uijeong/knowledge/committee-2026.md`, `wiki/how-to/claude-chrome-research-assistant.md`, `wiki/how-to/audit-questionnaire-with-ai.md`, `.claude/skills/audit-issue-report/SKILL.md`에 남아 있다. 고칠지 사용자가 정한다.
+
 ## 근거 자료 목록
 
 | 번호 | 자료 이름 | 저장 위치 | 쪽·위치 | 확인한 날짜 |
 |---|---|---|---|---|
-| 1 | 오늘 브랜치의 커밋과 파일 목록 | GitHub `claude/modest-mayer-e1qpv4` (`git diff --name-only origin/master origin/claude/modest-mayer-e1qpv4`) | 커밋 4개 | 2026-12-03 |
+| 1 | 오늘 브랜치의 커밋과 파일 목록(정리 전) | GitHub `claude/modest-mayer-e1qpv4` (`git diff --name-only origin/master origin/claude/modest-mayer-e1qpv4`) | 커밋 4개 | 2026-12-03 |
+| 2 | 정리된 브랜치·master 기록과 `.gitignore` | GitHub `claude/modest-mayer-e1qpv4`(커밋 `b3804ce`), master(커밋 `fbea8ca`) — `git log -- <파일>`, `git ls-tree -r` | `.gitignore` 23~34줄 | 2026-12-03 |
 
 ## 검수 기록
 
@@ -70,3 +83,4 @@ git diff --name-only origin/master origin/claude/modest-mayer-e1qpv4
 - [ ] 주의 4번: 자료실 주소와 의회·위원회 이름을 설정 예시에 남길지
 - [ ] `uijeong/README.md`의 웹 화면 주소를 공개 저장소에 두어도 되는지
 - [ ] GitHub 웹에서 브랜치에 `config.local.json`이 없는지 한 번 눈으로 확인
+- 검수자: 랑랑별 · 2026-12-03(추가 절 재검수) · 지적 높음 0 / 중간 2 / 낮음 2 · 고친 수 3. 중간 2건(master에 세 파일이 남아 있다)은 랑랑별이 새로 받지 않은 옛 master(`19a18b8`)를 본 것이라, 새로 받은 master(`fbea8ca`)로 확인해 '정리됨'으로 적음. 정리 주체는 근거를 붙여 적음. 랑랑별 규칙 어긋남은 '남은 것'에 적음
