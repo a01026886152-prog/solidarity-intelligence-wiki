@@ -1,0 +1,18 @@
+{
+ "case": "02-region-swap",
+ "title": "공실 단지 지역명 착오",
+ "lesson": "지역명 착오",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "지역명 착오",
+   "detector": "machine",
+   "level": "🔴",
+   "item": "노원구",
+   "keywords": [
+    "노원구",
+    "도봉구"
+   ]
+  }
+ ]
+}

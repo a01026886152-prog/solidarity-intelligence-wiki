@@ -1,0 +1,18 @@
+{
+ "case": "08-project-name",
+ "title": "사업명 오기",
+ "lesson": "사업명 오기",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "사업명 오기",
+   "detector": "machine",
+   "level": "🔴",
+   "item": "서울형 리모델링 임대사업",
+   "keywords": [
+    "서울형",
+    "리모델링형"
+   ]
+  }
+ ]
+}

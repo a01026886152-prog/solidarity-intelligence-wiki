@@ -1,0 +1,18 @@
+{
+ "case": "01-number-typo",
+ "title": "매입임대 실적 숫자 오기",
+ "lesson": "숫자 오기(일반)",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "숫자 오기",
+   "detector": "machine",
+   "level": "🔴",
+   "item": "1,284",
+   "keywords": [
+    "1,284",
+    "1,248"
+   ]
+  }
+ ]
+}

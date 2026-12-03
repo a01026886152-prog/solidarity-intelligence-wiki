@@ -1,0 +1,18 @@
+{
+ "case": "05-unit-mix",
+ "title": "백만원과 억원 혼동",
+ "lesson": "단위 혼동",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "단위 혼동",
+   "detector": "machine",
+   "level": "🟡",
+   "item": "350억",
+   "keywords": [
+    "백만원",
+    "단위"
+   ]
+  }
+ ]
+}

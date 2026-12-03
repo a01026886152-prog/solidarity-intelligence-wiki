@@ -1,0 +1,20 @@
+{
+ "case": "04-no-citation",
+ "title": "근거 없는 단정",
+ "lesson": "근거 없는 단정",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "근거 없는 단정",
+   "detector": "machine",
+   "level": "🔴",
+   "item": "2025년",
+   "line": "손을 놓았다",
+   "keywords": [
+    "손을 놓았다",
+    "근거 표시",
+    "출처 없"
+   ]
+  }
+ ]
+}

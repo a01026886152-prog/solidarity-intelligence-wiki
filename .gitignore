@@ -16,3 +16,6 @@ node_modules/
 # 기계 검증 보고서와 개인 설정은 PC에만 둔다
 *.기계검증.md
 uijeong/config.local.json
+
+# 시험 세트의 근거 발췌집은 가상 자료라 올린다
+!uijeong/review-set/cases/**/*.발췌.md

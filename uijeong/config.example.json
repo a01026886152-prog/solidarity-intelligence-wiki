@@ -1,0 +1,34 @@
+{
+  "_설명": "이 파일을 uijeong/config.local.json으로 복사해 내 정보로 바꾼다. config.local.json은 GitHub에 올라가지 않는다. 안내: docs/starter-kit.md",
+  "people": {
+    "user": "사용자 호칭 (예: 랑랑)",
+    "assistant": "총비서 AI 이름 (예: 해일심)",
+    "reviewer": "검수 AI 이름 (예: 랑랑별)"
+  },
+  "member": {
+    "name": "○○○",
+    "party": "",
+    "district": "",
+    "office": "○○○ 의원실"
+  },
+  "council": {
+    "name": "서울특별시의회 (제12대)",
+    "committee": "주택공간위원회",
+    "committee_file": "uijeong/knowledge/committee-2026.md"
+  },
+  "pc": {
+    "repo_path": "C:\\Users\\<사용자>\\Documents\\solidarity-intelligence-wiki",
+    "desktop_folder": "행정지원"
+  },
+  "accounts": {
+    "github_repo": "<계정>/solidarity-intelligence-wiki",
+    "archive_url": "https://talk.sakyowon.co.kr/system"
+  },
+  "check": {
+    "regions": ["종로구", "중구", "용산구", "성동구", "광진구", "동대문구", "중랑구", "성북구", "강북구", "도봉구",
+                "노원구", "은평구", "서대문구", "마포구", "양천구", "강서구", "구로구", "금천구", "영등포구", "동작구",
+                "관악구", "서초구", "강남구", "송파구", "강동구"],
+    "departments": ["주택실", "서울주택도시개발공사", "미래공간기획관", "디지털도시국", "서울AI재단"],
+    "_departments_설명": "과·팀 이름(예: 주택정책과)을 더하면 부서명 착오도 잡는다. 화면·문서 표기 그대로 적는다."
+  }
+}

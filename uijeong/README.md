@@ -55,6 +55,7 @@ Chrome이 연결되지 않은 곳에서 부르면 뉴스만 검색하고, 자료
 uijeong/
 ├── README.md               # 이 문서
 ├── profile.md              # 사용자 설정 (관점, 의원명, 어조, 출력)
+├── config.example.json     # 개인 설정 예시 → config.local.json으로 복사(GitHub 제외)
 ├── knowledge/
 │   ├── committee-2026.md   # 위원회 구성·소관 기관·일정
 │   ├── legal-basis.md      # 근거 법령 참고표, 상위법 저촉 체크리스트
@@ -65,7 +66,12 @@ uijeong/
 │   ├── md2hwpx.py          # Markdown → 한글(HWPX)
 │   ├── md2docx.py          # Markdown → DOCX
 │   ├── save-to-desktop.ps1 # 결과물·발췌집을 바탕화면 '행정지원' 폴더로 복사
+│   ├── factcheck.py        # 기계 검증: 숫자·날짜·사업명·지역·부서를 근거 원문과 대조
+│   ├── mistake_stats.py    # 실수 기록부 달별 집계
+│   ├── make_kit.py         # 규칙 템플릿 만들기(--build)·내 이름으로 적용(--apply)
+│   ├── config.py           # 설정 읽기
 │   └── requirements.txt
+├── review-set/             # 시험 문제 세트(가상 자료 15편)와 채점기 run.py
 ├── inbox/                  # 올린 자료 (git에 올리지 않음)
 └── outputs/                # 생성 문서
 
@@ -84,6 +90,7 @@ uijeong/
 ## 원칙
 
 - **총비서와 검수AI**: Claude는 총비서 **해일심**으로 일하고, 만든 문서는 넘기기 전에 검수AI **랑랑별**(`.claude/agents/rangrang-byeol.md`)이 다시 검토해 근거 없는 주장·틀린 수치·깨진 링크를 찾는다. 규칙은 저장소 맨 위 [`CLAUDE.md`](../CLAUDE.md)에 있다.
+- **세 관문 검수**: 기계 검증(`scripts/factcheck.py`) → 검수AI 랑랑별 → 사람 최종 확인. 실수는 [`docs/mistake-log.md`](../docs/mistake-log.md)에 남기고, 규칙을 바꾸면 [`review-set/`](review-set/README.md)으로 시험한다. 동료용 안내: [`docs/starter-kit.md`](../docs/starter-kit.md)
 - **찾아갈 수 있는 출처**: 근거마다 바로가기 링크를 붙이고, 링크가 없으면 자료 이름과 저장 위치(전체 경로, 지원시스템 메뉴 경로, 쪽)를 적는다.
 - **출처 우선**: 모든 수치와 사실에 출처 문서를 단다. 받은 자료에서 찾지 못한 수치는 `[확인 필요]`로 표시한다.
 - **조문 확인**: 법령 조문은 `knowledge/legal-basis.md`나 받은 자료에 있는 것만 쓰고, 그 밖은 `[조문 확인 필요]`로 표시한다. 최종본 전에 국가법령정보센터에서 현행 조문을 확인한다.

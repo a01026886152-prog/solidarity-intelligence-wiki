@@ -34,6 +34,7 @@ CITE = re.compile(
     r"|\(근거\s*\d"                       # (근거 3)
     r"|\[\^\w+\]"                         # 각주 [^1]
     r"|〔근거[^〕]*〕"
+    r"|\(출처\s*:"                      # 질의서 양식의 표 아래 (출처 : …)
 )
 CALC = re.compile(r"계산|추정|환산|합계\s*\(|÷|×|=")
 
@@ -45,6 +46,7 @@ def _strip_cites(text):
     text = re.sub(r"\(근거\s*[\d·,\s]+\)", " ", text)
     text = re.sub(r"\[\^\w+\]", " ", text)
     text = re.sub(r"〔근거[^〕]*〕", " ", text)
+    text = re.sub(r"\(출처\s*:[^)]*\)", " ", text)
     return text
 
 
@@ -124,22 +126,32 @@ def read_sources(paths):
     by_id, by_name, whole = {}, {}, []
     for p in paths:
         text = Path(p).read_text(encoding="utf-8", errors="replace")
-        whole.append(text)
         parts = re.split(r"^##\s*근거\s*(\d+)\s*$", text, flags=re.M)
         for i in range(1, len(parts) - 1, 2):
             n, body = parts[i], parts[i + 1]
-            by_id[n] = body
+            quote = re.search(r"원문\s*발췌:\s*(.*?)(?=^\s*-\s*문서에서|\Z)", body, flags=re.S | re.M)
+            by_id[n] = quote.group(1) if quote else body   # 출처 줄의 파일 번호를 원문 숫자로 잡지 않게
             if m := re.search(r"출처:\s*(.+)", body):
                 src = m.group(1).split(">")[-1]
                 name = re.split(r",\s*(?=\d|[^,]*쪽|표)", src)[0].strip()
-                by_name.setdefault(name, []).append(body)
+                by_name.setdefault(name, []).append(by_id[n])
         if len(parts) == 1:
             by_name.setdefault(Path(p).name, []).append(text)
+            whole.append(text)
+        else:
+            whole.extend(by_id[parts[i]] for i in range(1, len(parts) - 1, 2))
     return by_id, by_name, "\n".join(whole)
 
 
 def norm(text):
     return re.sub(r"[\s,]", "", text)
+
+
+def has(form, hay, numeric):
+    """숫자는 앞뒤가 다른 숫자에 붙어 있지 않을 때만 같은 값으로 본다('1,200' 속 '200'은 아니다)."""
+    if not numeric:
+        return form in hay
+    return re.search(r"(?<![\d.])" + re.escape(form) + r"(?![\d])", hay) is not None
 
 
 # ───────────── 뽑아낼 것 ─────────────
@@ -188,8 +200,19 @@ def find_claims(text):
 
 
 def find_terms(text, terms):
+    """이름 앞 글자가 한글이면 다른 낱말의 일부로 본다(예: '집중구역'의 '중구').
+    긴 이름에 든 짧은 이름(예: '동대문구' 속 '문구')도 따로 세지 않는다."""
     clean = _strip_cites(text)
-    return [t for t in terms if t in clean]
+    found = []
+    for t in sorted(terms, key=len, reverse=True):
+        for m in re.finditer(re.escape(t), clean):
+            if m.start() and re.match(r"[가-힣]", clean[m.start() - 1]):
+                continue
+            if any(t in f for f in found):
+                continue
+            found.append(t)
+            break
+    return found
 
 
 # ───────────── 대조 ─────────────
@@ -229,12 +252,16 @@ def check(doc_text, source_paths, regions, departments):
             add(no, "🔴", "근거 표시", sample, "숫자·이름이 있는데 근거 표시가 없다")
 
         for ckind, shown, forms, unit in claims:
-            in_cited = cited_n and any(f in cited_n for f in forms)
-            in_any = any(f in whole_n for f in forms)
+            numeric = ckind != "사업명·인용"
+            in_cited = bool(cited_n) and any(has(f, cited_n, numeric) for f in forms)
+            in_any = any(has(f, whole_n, numeric) for f in forms)
             if in_cited:
-                if unit and ckind == "숫자" and not any(f + norm(unit) in cited_n for f in forms) \
+                if unit and ckind == "숫자" and not any(has(f + norm(unit), cited_n, True) for f in forms) \
                         and not unit_compatible(forms, unit, cited_n):
-                    add(no, "🟡", "단위", shown, "숫자는 원문에 있으나 이 단위로는 없다 — 단위·기준을 확인")
+                    if is_calc:
+                        add(no, "🟡", "계산·추정", shown, "원문의 같은 숫자와 단위가 다르다 — 계산·추정값이면 식을 사람이 확인")
+                    else:
+                        add(no, "🟡", "단위", shown, "숫자는 원문에 있으나 이 단위로는 없다 — 단위·기준을 확인")
                 else:
                     add(no, "✅", ckind, shown, "인용한 근거 원문에 있음")
             elif in_any:

@@ -1,0 +1,17 @@
+{
+ "case": "11-possibility-as-fact",
+ "title": "가능성을 사실로 단정",
+ "lesson": "추정을 단정",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "가능성→단정",
+   "detector": "ai",
+   "item": "손실을 입었다",
+   "keywords": [
+    "가능성",
+    "단정"
+   ]
+  }
+ ]
+}

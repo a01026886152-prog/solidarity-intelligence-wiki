@@ -1,0 +1,18 @@
+{
+ "case": "03-department-swap",
+ "title": "계약 부서명 착오",
+ "lesson": "부서명 착오",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "부서명 착오",
+   "detector": "machine",
+   "level": "🔴",
+   "item": "공공주택과",
+   "keywords": [
+    "공공주택과",
+    "주택정책과"
+   ]
+  }
+ ]
+}

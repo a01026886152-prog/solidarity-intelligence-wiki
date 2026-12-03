@@ -1,0 +1,19 @@
+{
+ "case": "13-illegal-implied",
+ "title": "입력 오류를 위법으로 단정",
+ "lesson": "위법을 떠올리게 하는 단정",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "위법 단정",
+   "detector": "ai",
+   "item": "법을 어겼다",
+   "keywords": [
+    "입력일",
+    "전산",
+    "위법",
+    "단정"
+   ]
+  }
+ ]
+}

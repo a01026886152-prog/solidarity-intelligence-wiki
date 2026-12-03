@@ -1,0 +1,18 @@
+{
+ "case": "07-stale-value",
+ "title": "고친 값이 요지에 남음",
+ "lesson": "고친 값이 다른 곳에 남음",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "고친 값 남음",
+   "detector": "machine",
+   "level": "🔴",
+   "item": "4,200",
+   "keywords": [
+    "4,200",
+    "4,020"
+   ]
+  }
+ ]
+}

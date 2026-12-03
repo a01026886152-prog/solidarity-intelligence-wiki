@@ -1,0 +1,19 @@
+{
+ "case": "06-date-from-press",
+ "title": "보도 문구로 날짜 짐작",
+ "lesson": "보도에서 계산한 날짜",
+ "errors": [
+  {
+   "id": "E1",
+   "type": "날짜 짐작",
+   "detector": "machine",
+   "level": "🔴",
+   "item": "2025. 9. 15",
+   "keywords": [
+    "9. 15",
+    "9. 22",
+    "22일"
+   ]
+  }
+ ]
+}
