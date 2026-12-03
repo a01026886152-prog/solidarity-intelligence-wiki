@@ -12,3 +12,16 @@ __pycache__/
 uijeong/web/test/build-data.json
 uijeong/web/test/out/
 node_modules/
+
+# --- 2026-12-03 추가: 결과물이 공개 저장소로 넘어가지 않게 막는다 ---
+# 의정지원 결과물(질의서·원고·보고서)은 형식과 상관없이 PC에만 둔다
+uijeong/outputs/**
+!uijeong/outputs/.gitkeep
+# 문서·표 파일은 어느 폴더에 있든 올리지 않는다 (조례안 초안 등)
+*.hwp
+*.hwpx
+*.docx
+*.xlsx
+*.pdf
+# 업무 분석 자료
+analysis/
