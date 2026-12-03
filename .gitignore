@@ -12,3 +12,7 @@ __pycache__/
 uijeong/web/test/build-data.json
 uijeong/web/test/out/
 node_modules/
+
+# 기계 검증 보고서와 개인 설정은 PC에만 둔다
+*.기계검증.md
+uijeong/config.local.json
