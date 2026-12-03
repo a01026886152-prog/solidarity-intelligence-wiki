@@ -1,5 +1,5 @@
 {
- "case": "05-unit-mix",
+ "case": "case-05",
  "title": "백만원과 억원 혼동",
  "lesson": "단위 혼동",
  "errors": [
@@ -14,5 +14,6 @@
     "단위"
    ]
   }
- ]
+ ],
+ "old_name": "05-unit-mix"
 }

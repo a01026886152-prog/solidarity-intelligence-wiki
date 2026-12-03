@@ -1,5 +1,5 @@
 {
- "case": "06-date-from-press",
+ "case": "case-06",
  "title": "보도 문구로 날짜 짐작",
  "lesson": "보도에서 계산한 날짜",
  "errors": [
@@ -15,5 +15,6 @@
     "22일"
    ]
   }
- ]
+ ],
+ "old_name": "06-date-from-press"
 }

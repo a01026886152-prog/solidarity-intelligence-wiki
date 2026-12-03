@@ -1,6 +1,7 @@
 {
- "case": "15-clean-calc",
+ "case": "case-15",
  "title": "정상 문서(계산값 표시)",
  "lesson": "대조군(계산·추정 표시)",
- "errors": []
+ "errors": [],
+ "old_name": "15-clean-calc"
 }

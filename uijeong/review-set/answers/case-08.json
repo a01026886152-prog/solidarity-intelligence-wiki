@@ -1,5 +1,5 @@
 {
- "case": "08-project-name",
+ "case": "case-08",
  "title": "사업명 오기",
  "lesson": "사업명 오기",
  "errors": [
@@ -14,5 +14,6 @@
     "리모델링형"
    ]
   }
- ]
+ ],
+ "old_name": "08-project-name"
 }

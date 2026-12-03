@@ -1,5 +1,5 @@
 {
- "case": "10-household-vs-unit",
+ "case": "case-10",
  "title": "세대와 호 혼동",
  "lesson": "짝 숫자 섞기(세대/호)",
  "errors": [
@@ -16,5 +16,6 @@
     "호/세대"
    ]
   }
- ]
+ ],
+ "old_name": "10-household-vs-unit"
 }

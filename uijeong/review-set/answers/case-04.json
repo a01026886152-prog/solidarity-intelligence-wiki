@@ -1,5 +1,5 @@
 {
- "case": "04-no-citation",
+ "case": "case-04",
  "title": "근거 없는 단정",
  "lesson": "근거 없는 단정",
  "errors": [
@@ -16,5 +16,6 @@
     "출처 없"
    ]
   }
- ]
+ ],
+ "old_name": "04-no-citation"
 }

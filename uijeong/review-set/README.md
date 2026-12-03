@@ -53,11 +53,11 @@ python3 -I uijeong/review-set/run.py --ai uijeong/review-set/ai-reports/<날짜>
 
 실수 기록부에 '시험 사례: 만들 것'이 있으면 사례를 만든다.
 
-1. `cases/NN-영문-이름/`에 `doc.md`·`근거.발췌.md`·`request.txt`를 만든다. 실제 자료 대신 가상 수치를 쓰고 머리에 '시험용 가상'이라고 적는다.
-2. `answers/NN-영문-이름.json`에 정답을 적는다.
+1. `cases/case-NN/`에(폴더 이름에 실수 종류를 쓰지 않는다 — 검수 AI에게 정답 힌트가 된다) `doc.md`·`근거.발췌.md`·`request.txt`를 만든다. 실제 자료 대신 가상 수치를 쓰고 머리에 '시험용 가상'이라고 적는다.
+2. `answers/case-NN.json`에 정답을 적는다.
 
 ```json
-{"case": "NN-영문-이름", "title": "제목", "lesson": "실수 종류",
+{"case": "case-NN", "title": "제목", "lesson": "실수 종류",
  "errors": [{"id": "E1", "type": "실수 종류", "detector": "machine 또는 ai",
              "level": "🔴 또는 🟡 (machine일 때)", "item": "문서 속 틀린 글자",
              "keywords": ["보고서에 나와야 할 낱말", "..."]}]}

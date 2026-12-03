@@ -1,6 +1,7 @@
 {
- "case": "14-clean",
+ "case": "case-14",
  "title": "정상 문서(오류 없음)",
  "lesson": "대조군",
- "errors": []
+ "errors": [],
+ "old_name": "14-clean"
 }

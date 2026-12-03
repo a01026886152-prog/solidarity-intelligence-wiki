@@ -1,5 +1,5 @@
 {
- "case": "09-commit-vs-spent",
+ "case": "case-09",
  "title": "약정액을 집행액으로",
  "lesson": "짝 숫자 섞기(약정/집행)",
  "errors": [
@@ -13,5 +13,6 @@
     "120억"
    ]
   }
- ]
+ ],
+ "old_name": "09-commit-vs-spent"
 }

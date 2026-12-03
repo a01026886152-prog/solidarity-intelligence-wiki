@@ -1,5 +1,5 @@
 {
- "case": "13-illegal-implied",
+ "case": "case-13",
  "title": "입력 오류를 위법으로 단정",
  "lesson": "위법을 떠올리게 하는 단정",
  "errors": [
@@ -15,5 +15,6 @@
     "단정"
    ]
   }
- ]
+ ],
+ "old_name": "13-illegal-implied"
 }

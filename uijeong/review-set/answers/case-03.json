@@ -1,5 +1,5 @@
 {
- "case": "03-department-swap",
+ "case": "case-03",
  "title": "계약 부서명 착오",
  "lesson": "부서명 착오",
  "errors": [
@@ -14,5 +14,6 @@
     "주택정책과"
    ]
   }
- ]
+ ],
+ "old_name": "03-department-swap"
 }

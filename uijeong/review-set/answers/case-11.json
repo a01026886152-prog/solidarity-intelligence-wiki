@@ -1,5 +1,5 @@
 {
- "case": "11-possibility-as-fact",
+ "case": "case-11",
  "title": "가능성을 사실로 단정",
  "lesson": "추정을 단정",
  "errors": [
@@ -13,5 +13,6 @@
     "단정"
    ]
   }
- ]
+ ],
+ "old_name": "11-possibility-as-fact"
 }
