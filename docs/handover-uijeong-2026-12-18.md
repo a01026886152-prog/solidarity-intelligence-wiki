@@ -1,12 +1,12 @@
 # 의정지원(보도자료 스킬) 핸드오버 — 2026-12-18
 
 > 작성일: 2026-12-18 | 작성: 랑랑 + 총비서 해일심(Claude) | 검수: 랑랑별
-> 저장소: https://github.com/a01026886152-prog/solidarity-intelligence-wiki (작업 브랜치 `claude/fervent-clarke-90egdv`)
+> 저장소: https://github.com/a01026886152-prog/solidarity-intelligence-wiki (작업 브랜치 `claude/fervent-clarke-90egdv`, [PR #19](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/pull/19)로 2026-12-18 master에 합침)
 > 사실 확인: 의정지원 시스템 https://talk.sakyowon.co.kr/system · 법 확인: 국가법령정보센터 https://www.law.go.kr
 
 ## 한 줄 요약
 
-박이강 의원 보도자료를 쓸 때 늘 쓰는 `press-release` 스킬(틀·원칙·헤드라인·법적 점검)을 만들어 작업 브랜치에 올렸다. 모범 보도자료 3건을 썼다. 사용자 PC의 데스크톱 앱 **로컬 세션**에서 이 스킬이 자동으로 적용되는 것을 확인했다. 스킬은 아직 master에 합쳐지지 않았다.
+박이강 의원 보도자료를 쓸 때 늘 쓰는 `press-release` 스킬(틀·원칙·헤드라인·법적 점검)을 만들어 작업 브랜치에 올렸다. 모범 보도자료 3건을 썼다. 사용자 PC의 데스크톱 앱 **로컬 세션**에서 이 스킬이 자동으로 적용되는 것을 확인했다. 스킬은 [PR #19](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/pull/19)로 master에 합쳤다.
 
 ## 오늘 완료한 작업
 
@@ -20,7 +20,7 @@
 | `63f43ac` | 우선순위를 다시 세움(법·사실 > 보도자료 원칙 > 의원 관점 > 의원 형식). 법적 점검(`legal.md`) 추가, 크롬 패널용 지침 `docs/chrome-panel-press-release.md` 추가 |
 | `6950fb1` | `legal.md`에 랑랑별 검수 반영(출처 귀속, 찾기어·발췌집 안내) |
 | (커밋 안 함, GitHub 제외) | 모범 보도자료 3건과 Chrome 초안·최종본 비교 문서(`uijeong/outputs/press/`), 기준 예시 HWP와 추출 글자(`uijeong/outputs/research/press-samples/`). 모두 랑랑별 검수를 마침 |
-| (PR 없음) | 오늘 만든 PR은 없다. 사용자가 PR을 만들라고 하지 않았다 |
+| `756c8ca` / [#19](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/pull/19) | 이 핸드오버와 위키 덧붙임 커밋. 사용자 요청으로 PR #19를 만들어 master에 합침(병합 커밋 `d483755`) |
 
 ## 내린 결정과 이유
 
@@ -42,7 +42,7 @@
 | 틀·원칙·우선순위 | `.claude/skills/press-release/form.md` |
 | 헤드라인·부제 규칙, 서울시 본보기 | `.claude/skills/press-release/headline.md` |
 | 법적 점검(L1~L9), 사실·법 확인하는 곳 | `.claude/skills/press-release/legal.md` |
-| 크롬 패널에 붙여 넣는 지침 | `docs/chrome-panel-press-release.md` (원문 주소: `https://raw.githubusercontent.com/a01026886152-prog/solidarity-intelligence-wiki/claude/fervent-clarke-90egdv/docs/chrome-panel-press-release.md`, master에는 아직 없음) |
+| 크롬 패널에 붙여 넣는 지침 | `docs/chrome-panel-press-release.md` (원문 주소: `https://raw.githubusercontent.com/a01026886152-prog/solidarity-intelligence-wiki/master/docs/chrome-panel-press-release.md`) |
 | 한글(HWP 5) 글자 추출 | `uijeong/scripts/hwp2txt.py` (`olefile` 필요, `requirements.txt`에 이미 있음) |
 | 모범 보도자료·비교 문서 (GitHub 제외, 클라우드 세션에만 있었음) | `uijeong/outputs/press/2026-12-18-model-press-releases.md`, `…-model-press-release-housing-question.md`, `…-chrome-draft-vs-final.md`, `press-release-skill.zip` |
 | 기준 예시 원본 (GitHub 제외, PC에 복사함) | PC `uijeong\outputs\research\press-samples\` (최종본 2건, `drafts\` 보완본 2건, `seoul-best\` 서울시 본보기 1건) |
@@ -50,7 +50,7 @@
 
 ## 남은 작업
 
-1. **스킬을 master에 합칠지 정하기** — 지금은 작업 브랜치에만 있다. PC 로컬 세션은 이 브랜치에서 돌아가므로 쓰는 데는 문제가 없다. 합치려면 PR이 필요하다(사용자 결정).
+1. ~~스킬을 master에 합칠지 정하기~~ — 2026-12-18 사용자 요청으로 PR #19를 합침.
 2. **PC master가 갈라진 이유 확인** — 합치기 전에 PC 세션에서 `git log master..origin/master`와 `git log origin/master..master`를 확인한다. 지운 비공개 기록이 PC master에 남아 있는지도 본다.
 3. **모범 보도자료의 사실 확인** — 클라우드 세션은 의정지원 시스템에 닿지 못해 확인하지 못했다. 회의록(11-19 시정질문 답변), 국토부 계획(안)·공청회 내용, 기업 사명, 직함, 시상 장소, 통계 정의, 인용문(의원 확인) 등이 남았다. 이 문서들은 클라우드 세션에만 있어 PC에서 보려면 다시 만들어야 할 수 있다.
 4. **헤드라인 규칙 보강** — PC의 지난 보도자료들(전문위원실 폴더, 카카오톡 받은 파일)을 로컬 세션에서 읽어 `headline.md`를 보강한다. 스킬을 고치기 전에 사용자에게 묻는다.
@@ -58,7 +58,7 @@
 
 ### 사용자가 직접 해야 할 일
 
-- PR을 만들지(스킬을 master에 합칠지) 정하기
+- PC에서 master를 `git pull`하기 전에 남은 작업 2번(갈라진 이유)부터 확인하기
 - 보도자료는 데스크톱 앱 로컬 세션에서 맡기기. 크롬 패널에는 원문 찾아오기만 맡기기
 - 의원 인용문은 의원에게 확인받기
 
@@ -106,6 +106,5 @@
 
 - 검수자: 랑랑별 · 2026-12-18 · 1차 지적 높음 1 / 중간 2 / 낮음 4 · 고친 수 6(높음 1, 중간 2, 낮음 3) · 재검수 높음 0 / 중간 0 / 낮음 2, 모두 고침
   - 고친 것: '스킬은 로컬 세션에서만 적용'을 '저장소를 연 Claude Code 세션(로컬·클라우드)에 적용, 로컬을 쓰는 이유는 PC Chrome·파일'로 바로잡음. 크롬 패널이 못 읽는다는 단정을 '(추정)'으로 낮춤. requirements.txt '추가'를 '이미 있음'으로. PC 화면 확인 사실에 출처 표시. 검수 기록 채움
-  - 고치지 않은 것: 작업 브랜치 링크(master 병합 뒤 바꿈)
-- 남은 확인 필요: Chrome 패널이 저장소 스킬을 읽지 않는다는 점을 공식 도움말로 확인 못 함. 이 핸드오버를 푸시한 뒤 위키 근거 7 링크가 열리는지 확인, master 병합 뒤 링크를 master 주소로 바꿈
+- 남은 확인 필요: Chrome 패널이 저장소 스킬을 읽지 않는다는 점을 공식 도움말로 확인 못 함. PR #19 병합 뒤 위키 근거 7과 크롬 패널 지침 주소를 master로 바꿈
 - 오늘 문서별 검수: 스킬 문서들과 크롬 패널 지침은 각 파일 끝 검수 기록 참고. 모범안 A·B는 중간 5 / 낮음 7, 12건 고침. 시정질문 모범안은 1차 높음 1 / 중간 6 / 낮음 6을 모두 고쳤고, 2차는 낮음 6. 비교 문서는 1차 1 / 4 / 5, 2차 0 / 0 / 4.
