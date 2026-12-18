@@ -96,7 +96,7 @@ Desktop 앱 세션에 "○○ 주소를 새 탭으로 열고 화면에 뭐가 �
 | 4 | 작업 규칙(검수AI·근거 표시) | [`CLAUDE.md`](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/blob/master/CLAUDE.md) | '근거 자료 표시', '검수 절차' | 2026-10-26 |
 | 5 | 자료실 근거 기준 | [`uijeong/knowledge/sakyowon-archive.md`](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/blob/master/uijeong/knowledge/sakyowon-archive.md) | 3절, '근거 발췌집' | 2026-10-27 |
 | 6 | 2026-10-26~27 시험 기록 (비공개) | 저장소 [`docs/handover-uijeong-2026-10-27.md`](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/blob/master/docs/handover-uijeong-2026-10-27.md) '레슨' | 레슨 1·3·4 | 2026-10-27 |
-| 7 | 2026-12-18 보도자료 지침 작업 기록 | 저장소 [`docs/handover-uijeong-2026-12-18.md`](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/blob/claude/fervent-clarke-90egdv/docs/handover-uijeong-2026-12-18.md) '내린 결정', '스킬' 1·2 | 2026-12-18 |
+| 7 | 2026-12-18 보도자료 지침 작업 기록 | 저장소 [`docs/handover-uijeong-2026-12-18.md`](https://github.com/a01026886152-prog/solidarity-intelligence-wiki/blob/master/docs/handover-uijeong-2026-12-18.md) '내린 결정', '스킬' 1·2 | 2026-12-18 |
 
 ---
 
@@ -108,4 +108,4 @@ Desktop 앱 세션에 "○○ 주소를 새 탭으로 열고 화면에 뭐가 �
 - 남은 확인 필요: 작성자 이름을 공개 위키에 그대로 쓸지
 - 2026-10-27 덧붙임: 6단계(근거 남기기)와 '자주 하는 실수' 3줄 추가 · 검수: 랑랑별 · 지적 높음 0 / 중간 2 / 낮음 2 · 고친 수 4 (시험 안 한 기능에 '시험 중', 새 줄에 근거 연결·겪은 범위로 줄임, 찾기 설명 일반화, 작성자 이름 결정 반영)
 - 작성자 이름: 사용자가 '랑랑' 그대로 두기로 함(2026-10-26). 위의 '남은 확인 필요'는 닫음.
-- 2026-12-18 덧붙임: 7단계(쓰기와 원문 확인 나누기)와 '자주 하는 실수' 2줄 추가 · 검수: 랑랑별 · 지적(핸드오버와 함께) 높음 1 / 중간 2 / 낮음 4 · 이 문서 관련 고친 수 2 (적용 범위를 '로컬만'에서 'Claude Code 세션'으로 바로잡음, 패널 단정을 추정으로 낮춤) · 남은 확인 필요: 패널 동작을 공식 도움말로 확인 못 함, 근거 7 링크는 브랜치 푸시 뒤 열림
+- 2026-12-18 덧붙임: 7단계(쓰기와 원문 확인 나누기)와 '자주 하는 실수' 2줄 추가 · 검수: 랑랑별 · 지적(핸드오버와 함께) 높음 1 / 중간 2 / 낮음 4 · 이 문서 관련 고친 수 2 (적용 범위를 '로컬만'에서 'Claude Code 세션'으로 바로잡음, 패널 단정을 추정으로 낮춤) · 남은 확인 필요: 패널 동작을 공식 도움말로 확인 못 함, 근거 7 링크는 PR #19 병합 뒤 master 주소로 바꿈
