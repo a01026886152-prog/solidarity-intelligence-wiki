@@ -54,6 +54,10 @@
   4. 출력에 `ONEDRIVE:`가 나오면 바탕화면이 OneDrive와 동기화되는 것이다. 발췌집에는 자료함 원문이 들어가 OneDrive(클라우드)에 올라가게 되므로, 처음 한 번은 복사하기 전에 사용자에게 묻는다. 허락하면 `uijeong/outputs/research/.desktop-onedrive-ok` 파일을 만들어 두고 다음부터는 묻지 않는다(이 폴더는 GitHub에 올라가지 않는다). 거절하면 문서만 복사하고 발췌집은 저장소 안에만 둔다.
   5. 클라우드 세션(바탕화면이 없는 곳)에서는 하지 않고, PC 세션에서 다시 하라고 알린다.
 
+## 보도자료
+
+- 보도자료를 쓸 때는 **언제나** `press-release` 스킬을 쓰고, `.claude/skills/press-release/form.md`의 틀(머리 표·제목·부제·□ 본문·인용·꼬리)과 작성 원칙을 지킨다. 기준 예시는 2026-12-17 배포본 2건(`uijeong/outputs/research/press-samples/`, GitHub 제외).
+
 ## 작업을 마칠 때: `정리해`
 
 - 사용자가 **"정리해"**라고 하면 `wrap-up` 스킬(`.claude/skills/wrap-up/SKILL.md`)을 실행한다. 핸드오버, 그날 배운 스킬·레슨, 본인 위키 배포까지 한 번에 한다.
