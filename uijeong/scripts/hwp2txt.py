@@ -24,7 +24,8 @@ def txt(path):
                     c=struct.unpack_from('<H',b,j)[0]
                     if c in (1,2,3,4,5,6,7,8,11,12,14,15,16,17,18,19,20,21,22,23): j+=16; 
                     elif c==9: t.append('\t'); j+=16
-                    elif c in (10,13): j+=2
+                    elif c==10: t.append('\n'); j+=2  # 문단 안 줄바꿈(Shift+Enter)
+                    elif c==13: j+=2
                     elif c<32: j+=2
                     else: t.append(chr(c)); j+=2
                 out.append(('  '*lvl)+''.join(t))
